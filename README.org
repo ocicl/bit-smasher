@@ -4,7 +4,7 @@ Common Lisp library for handling bit vectors, bit vector arithmetic, and type co
 
 |---------+---------------------------------------------------|
 | source  | git:https://github.com/thephoeron/bit-smasher.git |
-| commit  | 715f8ae                                           |
+| commit  | 8800fd6                                           |
 | systems | bit-smasher                                       |
 |---------+---------------------------------------------------|
   
